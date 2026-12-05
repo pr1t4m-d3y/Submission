@@ -1,11 +1,13 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        string newString=to_string(x);
-        int a=0;
-        for (int i=0;i<newString.length()/2;i++){
-            if (newString[i]!=newString[newString.length()-1-i]) return false;
+        if (x<0) return 0;
+        int cpy=x;
+        long long newX=0;
+        while (x!=0){
+            newX=(newX*10)+(x%10);
+            x/=10;
         }
-        return true;
+        return cpy==newX;
     }
 };
