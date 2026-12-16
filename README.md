@@ -171,6 +171,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/pr1t4m-d3y/Submission/tree/main/0112-path-sum/) | Easy |
+| [0437-path-sum-iii](https://github.com/pr1t4m-d3y/Submission/tree/main/0437-path-sum-iii/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Depth-First Search
@@ -180,6 +181,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/pr1t4m-d3y/Submission/tree/main/0112-path-sum/) | Easy |
+| [0437-path-sum-iii](https://github.com/pr1t4m-d3y/Submission/tree/main/0437-path-sum-iii/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Breadth-First Search
@@ -198,6 +200,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/pr1t4m-d3y/Submission/tree/main/0112-path-sum/) | Easy |
+| [0437-path-sum-iii](https://github.com/pr1t4m-d3y/Submission/tree/main/0437-path-sum-iii/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/pr1t4m-d3y/Submission/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## DP on Trees
